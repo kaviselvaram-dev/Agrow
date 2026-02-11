@@ -1,0 +1,149 @@
+.container {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.icon {
+    color: var(--color-accent);
+}
+
+.status {
+    font-size: 0.75rem;
+    color: var(--color-text-secondary);
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.lobby {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 16px;
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--color-border);
+}
+
+.lobbyHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--color-text-primary);
+}
+
+.progressBarBg {
+    height: 12px;
+    background: #374151;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progressBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, #10b981, #34d399);
+    border-radius: 6px;
+    position: relative;
+}
+
+.glow {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 10px;
+    background: #fff;
+    opacity: 0.5;
+    filter: blur(4px);
+}
+
+.subtext {
+    font-size: 0.8rem;
+    color: var(--color-accent);
+    margin-top: 8px;
+    text-align: center;
+}
+
+.participants {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.participantRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background var(--transition-fast);
+}
+
+.participantRow:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--color-surface-hover);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-primary);
+    font-weight: 600;
+    font-size: 0.85rem;
+    border: 1px solid var(--color-border);
+}
+
+.pName {
+    font-size: 0.9rem;
+    color: var(--color-text-primary);
+}
+
+.pTime {
+    font-size: 0.75rem;
+    color: var(--color-text-secondary);
+}
+
+.pQty {
+    font-weight: 600;
+    color: var(--color-primary-light);
+}
+
+.joinBtn {
+    background: transparent;
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border);
+    padding: 10px;
+    border-radius: var(--border-radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    transition: all var(--transition-fast);
+}
+
+.joinBtn:hover {
+    background: var(--color-surface-hover);
+    color: var(--color-text-primary);
+}

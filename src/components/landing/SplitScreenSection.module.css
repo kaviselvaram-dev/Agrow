@@ -1,0 +1,113 @@
+.container {
+    min-height: 80vh;
+    display: flex;
+    overflow: hidden;
+    color: var(--color-text-primary);
+}
+
+.leftPanel,
+.rightPanel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 6vw;
+    /* More padding for luxury feel */
+    transition: all 0.5s ease;
+}
+
+/* Left Panel: Clean White (The Problem) */
+.leftPanel {
+    background-color: #ffffff;
+    border-right: 1px solid var(--color-border);
+}
+
+/* Right Panel: Deep Green (The Solution) */
+.rightPanel {
+    background-color: #1a4d2e;
+    /* Deep Forest Green */
+    color: #ffffff;
+}
+
+.content {
+    max-width: 500px;
+    margin: 0 auto;
+    /* Center the content block */
+}
+
+/* Typography alignment */
+.title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    /* Editorial thin */
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.leftPanel .title {
+    color: var(--color-text-primary);
+}
+
+.rightPanel .title {
+    color: #ffffff;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+.leftPanel .description {
+    color: var(--color-text-secondary);
+}
+
+.rightPanel .description {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.listItem {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Icons */
+.icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.leftPanel .icon {
+    color: var(--color-text-muted);
+}
+
+.rightPanel .icon {
+    color: #d97706;
+    /* Earthy Gold accent */
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .leftPanel,
+    .rightPanel {
+        padding: 60px 24px;
+    }
+}

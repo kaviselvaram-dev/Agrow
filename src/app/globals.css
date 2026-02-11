@@ -1,0 +1,105 @@
+:root {
+  /* Agrow Luxury Light Theme (Field-Site Reference) */
+
+  /* Brand Palette */
+  --color-primary: #1a4d2e;
+  /* Deep Forest Green - Trust & Growth */
+  --color-primary-light: #2d8a52;
+  --color-primary-dark: #0f2e1b;
+
+  --color-accent: #d97706;
+  /* Earthy Gold - Harvest */
+
+  /* Editorial Grayscale */
+  --color-background: #ffffff;
+  /* Pure White */
+  --color-surface: #ffffff;
+  --color-surface-hover: #f9fafb;
+  /* Very light gray */
+  --color-border: #e5e7eb;
+  /* Light Gray */
+
+  /* Typography Colors */
+  --color-text-primary: #111111;
+  /* Near Black - Sharp Contrast */
+  --color-text-secondary: #4b5563;
+  /* Cool Gray */
+  --color-text-muted: #9ca3af;
+
+  /* Status */
+  --color-success: #15803d;
+  /* Natural Green */
+  --color-warning: #b45309;
+  --color-error: #b91c1c;
+
+  /* Spacing & Radius - Refined */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  /* Slightly tighter radii */
+
+  /* Shadows - Subtle & Soft */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+
+  /* Transitions */
+  --transition-normal: 200ms ease-out;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: 'Inter', -apple-system, sans-serif;
+  /* Clean Sans Serif */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Typography Scale */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  /* Tight editorial tracking */
+  color: var(--color-text-primary);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+/* Utilities */
+.container-width {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Custom Selection */
+::selection {
+  background: var(--color-primary);
+  color: white;
+}

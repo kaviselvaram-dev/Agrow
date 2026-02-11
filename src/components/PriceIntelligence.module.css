@@ -1,0 +1,83 @@
+.widget {
+    background-color: var(--color-surface);
+    border-radius: var(--border-radius-lg);
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.badge {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    color: white;
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.priceDisplay {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.unit {
+    color: var(--color-text-secondary);
+}
+
+.trend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.up {
+    color: var(--color-success);
+}
+
+.down {
+    color: var(--color-error);
+}
+
+.analysis {
+    background-color: rgba(99, 102, 241, 0.1);
+    /* Indigo tint */
+    padding: 12px;
+    border-radius: var(--border-radius-md);
+    border-left: 3px solid #6366f1;
+}
+
+.analysisText {
+    font-size: 0.9rem;
+    color: var(--color-text-primary);
+    margin-bottom: 4px;
+}
+
+.subText {
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+}
